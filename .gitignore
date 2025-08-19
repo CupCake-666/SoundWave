@@ -1,0 +1,67 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel
+/.env
+/.env.backup
+/.env.production
+/storage/*.key
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# Build outputs
+/public/build
+/public/hot
+/public/storage
+/public/js
+/public/css
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Docker
+/docker-compose.override.yml
+
+# Music files (placeholder - in production you'd include these)
+/storage/app/public/music/*.mp3
+/storage/app/public/music/*.wav
+/storage/app/public/music/*.flac
+/storage/app/public/covers/*.jpg
+/storage/app/public/covers/*.png
+/storage/app/public/covers/*.jpeg
+
+# Temporary files
+*.tmp
+*.temp
